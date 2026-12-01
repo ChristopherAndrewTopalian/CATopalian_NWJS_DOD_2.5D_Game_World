@@ -1,5 +1,5 @@
 # CATopalian NWJS DOD 2.5D Game World v0.1.0
-A very easy NWJS JavaScript Game Engine that is based entirely on Data Oriented Design for excellent efficiency and ease of use.
+A very easy NWJS JavaScript 2.5D Game Engine that is based entirely on Data Oriented Design for excellent efficiency and ease of use.
 
 ---
 
