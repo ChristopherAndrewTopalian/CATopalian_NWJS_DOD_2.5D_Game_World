@@ -3,9 +3,11 @@ A very easy NWJS JavaScript Game Engine that is based entirely on Data Oriented 
 
 ---
 
-![001](src/textures/screenshots/001.webp)
+![001](app/src/textures/screenshots/001.webp)
 
-![002](src/textures/screenshots/002.webp)
+![002](app/src/textures/screenshots/002.webp)
+
+![003](app/src/textures/screenshots/003.webp)
 
 ---
 
