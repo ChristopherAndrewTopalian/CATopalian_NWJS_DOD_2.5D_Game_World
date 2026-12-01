@@ -1,11 +1,11 @@
 {
-    "name": "catopalian-nwjs-dod-3d-game-world",
-    "version": "1.0.0",
-    "description": "Data Oriented Design 3D Game World",
-    "main": "CATopalian_NWJS_DOD_3D_Game_World.html",
+    "name": "catopalian-nwjs-dod-2.5d-game-world",
+    "version": "0.1.0",
+    "description": "Data Oriented Design 2.5D Game World",
+    "main": "CATopalian_NWJS_DOD_2.5D_Game_World.html",
     "window":
     {
-        "title": "CATopalian NWJS DOD 3D Game World",
+        "title": "CATopalian NWJS DOD 2.5D Game World",
         "icon": "src/textures/icons/001.png",
         "width": 1280,
         "height": 720,
