@@ -408,7 +408,7 @@ function attach3DModelToEntity(whichEntityName, folderPath, fileName, desiredAni
 //----//
 
 // ===
-// [12] 3D CHARACTER ANIMATION & FACING SYSTEM (Called inside gameLoop)
+// 3D CHARACTER ANIMATION & FACING SYSTEM (Called inside gameLoop)
 // ===
 function update3DCharacterSystem()
 {
@@ -466,7 +466,7 @@ function update3DCharacterSystem()
 //===
 
 // ===
-// [13] INTELLIGENT PROCEDURAL SECOND LIFE RIG CONTROLLER
+// INTELLIGENT PROCEDURAL SECOND LIFE RIG CONTROLLER
 // ===
 let SL_RIG_AXES = {
     armDropAxis: 'z',      // Axis that lowers arms from T-pose down to sides ('x', 'y', or 'z')
@@ -669,8 +669,6 @@ function updateIntelligentRigSystem()
         rotateSlBone(bones, 'mEyeRight', forwardAxis, rightSideAxis, 0, gazePitch * 0.55);
     }
 }
-
-//----//
 
 //----//
 
@@ -946,7 +944,7 @@ function footstepSystem()
     {
         stepTick += 1;
 
-        // Play one step every 16 frames (~3.7 steps per second at 60 FPS)
+        // Play one step every 28 frames
         if (stepTick >= 28)
         {
             stepTick = 0;
